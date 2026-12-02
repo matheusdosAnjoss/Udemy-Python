@@ -1,5 +1,5 @@
 from django.shortcuts import render
-
+from blog.data import posts
 
 # Create your views here.
 def blog(request):
@@ -9,6 +9,7 @@ def blog(request):
     context = {
         'text': 'Estamos no Blog, Bem vindo!',
         'title': 'Site do Blog',
+        'posts': posts
     }
 
     return render(
