@@ -7,7 +7,7 @@ def blog(request):
 
     
     context = {
-        'text': 'Estamos no Blog, Bem vindo!',
+        #'text': 'Estamos no Blog, Bem vindo!',
         'title': 'Site do Blog',
         'posts': posts
     }
