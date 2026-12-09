@@ -18,6 +18,22 @@ def blog(request):
         context
     )
 
+def post(request, id):
+    print('Post', id)
+
+    
+    context = {
+        #'text': 'Estamos no Blog, Bem vindo!',
+        # 'title': 'Site do Blog',
+        'posts': posts
+    }
+
+    return render(
+        request,
+        'blog/index.html',
+        context
+    )
+
 def exemplo(request):
     print('exemplo')
 
