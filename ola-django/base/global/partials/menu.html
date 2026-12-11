@@ -1,5 +1,9 @@
-<nav>
-    <ul>
+<nav class="menu" aria-label="Navegação principal">
+    <button class="menu_toggle" type="button" aria-expanded="false" aria-controls="menu-links" aria-label="Abrir menu">
+        <span class="menu_toggle_icon" aria-hidden="true"></span>
+        <span>Menu</span>
+    </button>
+    <ul class="menu_links" id="menu-links">
         <li>
             <a href="{% url "home:home" %}">Home</a>
         </li>
